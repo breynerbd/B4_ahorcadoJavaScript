@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ahorcado básico</title>
+  <style>
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100%; 
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: white;
+        }
+
+    .contenedor {
+        text-align: center;
+        padding: 30px;
+        border-radius: 10px;
+    }
+
+    .datos{
+        text-align: left;
+    }
+
+    #palabra { 
+        font-size: 28px; 
+        letter-spacing: 8px; 
+        margin: 20px 0; 
+    }
+
+    #letras button { 
+        margin: 4px; 
+        padding: 8px 12px;
+        font-size: 18px;
+    }
+
+    #mensaje { 
+        font-size: 22px; 
+        color: red; 
+        margin-top: 20px; 
+    }
+
+    #dibujo { 
+        font-family: monospace; 
+        white-space: pre; 
+        margin-top: 10px;
+        font-size: 40px; 
+        line-height: 1.2;
+        min-height: 200px;
+    }
+
+
+  </style>
+</head>
+<body>
+
+    <div class="contenedor">
+        <div class="datos">
+            <h4 class="datos">Breyner Alexander Benitez Diaz</h4>
+            <h4 class="datos">2021497</h4>
+            <h4 class="datos">IN5CM</h4>
+        </div>
+
+        <h2>Juego del Ahorcado</h2>
+        <div id="dibujo"></div>
+        <div id="palabra"></div>
+        <div id="letras"></div>
+        <div id="mensaje"></div>
+    </div>
+    <script src="ahorcado.js"></script>
+
+</body>
+</html>
