@@ -1,0 +1,24 @@
+Breyner Alexander Benitez Diaz
+2021497
+IN5CM
+            
+            Ahorcado - JavaScript
+    Elaborar un juego de ahorcado con HTML y JavaScript
+    
+    Instricciones:
+        1)Deberá utilizar un vector de 20 palabras
+        2)Casa palabra se genera aleatoreamente 
+        3)De mostrarse en en el navegador las líneas por cada una de las letras dibujadas en el documento
+        4)Los botones deben generarse en tiempo de ejecución con cada una de las letras
+        5)Deben contabilizarse los intentos
+            Son máximo de 7 intentos y cada intento deberá dibujar lo siguiente
+                -Intento 1 dibujar la cabeza
+                -Intento 2 dibunar el torzo
+                -Intento 3 dibujar un pie
+                -Intento 4 dibujar otro pie
+                -Intento 5 dibujar un brazo
+                -Intento 6 dibujar otro brazo
+                -Intento 7 ahorcado
+            Al finalizar los 7 intentos si no descubrió la palabra debe mostrar cuál era la palabra
+        6)Debe llevar un control de qué letras ya se usaron porque deberá validar que no pueda poner la misma letra
+        7)Si gana antes de los 7 intentos deberá mostra un mensaje que adivinó la palabra y la cantidad de intentos
